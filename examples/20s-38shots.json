@@ -1,0 +1,9 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "average_fps": 25,
+  "duration_seconds": 20,
+  "frame_count": 500,
+  "max_black_frames": 0,
+  "expected_cut_count": 37
+}
